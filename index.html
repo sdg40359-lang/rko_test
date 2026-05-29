@@ -3,16 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RKO Hub - جاري الفحص</title>
+    <title>جاري الفحص السريع...</title>
     <style>
         body {
-            background-color: #0b0f19;
-            color: #ffffff;
+            background-color: #0d1117;
+            color: #c9d1d9;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             display: flex;
-            flex-direction: column;
-            align-items: center;
             justify-content: center;
+            align-items: center;
             height: 100vh;
             margin: 0;
         }
@@ -20,7 +19,7 @@
             text-align: center;
             padding: 20px;
             border-radius: 10px;
-            background: #111827;
+            background: #161b22;
             box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
         }
         .loader {
@@ -36,22 +35,27 @@
             0% { transform: rotate(0deg); }
             100% { transform: rotate(360deg); }
         }
-        h1 { font-size: 20px; color: #f3f4f6; }
-        p { color: #9ca3af; font-size: 14px; }
+        h1 { font-size: 20px; color: #f0f6fc; }
+        p { color: #8b949e; font-size: 14px; }
     </style>
 </head>
 <body>
 
 <div class="container">
     <div class="loader"></div>
-    <h1>جاري الاتصال بخوادم الفحص المعزولة...</h1>
+    <h1>جاري الاتصال بخادم الفحص المعزول...</h1>
     <p>يرجى الانتظار، يتم الآن تهيئة اختبار حماية RKO Hub</p>
 </div>
 
 <script>
-    // بعد ثانيتين، يتم تحويل الزائر تلقائياً للمقطع المقصود
+    // 1. إرسال الإشارة برمجياً إلى نفق الـ Pinggy ليوصلها لبرنامجك على البيسي
+    // امسح العبارة المكتوبة بالكامل تحت وحط رابط الـ pinggy حقك مكانها
+    fetch("حط_رابط_pinggy_هنا/log?ip=visitor")
+    .catch(err => console.log("Error sending log:", err));
+
+    // 2. بعد ثانيتين (2000 مللي ثانية) يحول أخوك تلقائياً لمقطع اليوتيوب
     setTimeout(function() {
-        window.location.href = "https://www.youtube.com/watch?v=dQw4w9WgXcQ"; // ضع رابط مقطع الفيديو هنا
+        window.location.href = "https://www.youtube.com/watch?v=dQw4w9WgXcQ"; 
     }, 2000);
 </script>
 
